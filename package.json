@@ -38,7 +38,7 @@
     "mkdirp": "^0.5.5",
     "moment": "^2.25.1",
     "node-cron": "^1.2.1",
-    "node-sass": "^4.13.1",
+    "node-sass": "^9.0.0",
     "nodemailer": "^4.7.0",
     "nodemailer-mailgun-transport": "^1.4.0",
     "passport": "0.3.0",
@@ -54,7 +54,7 @@
     "sendmail": "^1.6.1",
     "socket.io-redis": "~1.0.0",
     "unirest": "git+https://git@github.com/pantsel/unirest-nodejs.git#master",
-    "uuid": "^3.4.0",
+    "uuid": "^14.0.0",
     "validator": "4.2.1"
   },
   "devDependencies": {
